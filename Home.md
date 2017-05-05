@@ -23,3 +23,20 @@ Week 9: Continue to implement the changes in algorithms that are dependent on th
 
 Week 10:  Debug and make the final touches on the way the device moves as well as work on the documentation and website for our presentation.
 
+#### Progress
+For the first few weeks of this course, we spent most of our time researching and looking into the various ways in which we could utilize the PYNQ-Z1 board to create a collision-avoidance system for autonomous vehicles. Using computer vision was one of our original ideas; however, due to time constraints and the small team size, we chose to use an ultrasonic sensor to help determine the distance to an object or obstacle that it detects while scanning. However, because we realized our projected seemed a bit too ambitious (with Kasra’s words of advice), we will potentially be simplifying the project to program the PYNQ board to store key value pairs of angle and distance, using a stationary robot that scans an area left to right. 
+
+#### Sensors / Actuators
+
+- HC- SR04 Ultrasonic sensor x2
+- Servo Motor x2
+- Arduino Car kit including:
+- 2 DC motors
+- Car frame
+- Battery pack
+
+In order for a robot to be fully functional, several components need to be attached: For its eyes, we use an ultrasonic sensor (Fig. 1) that mounts on top of a servo motor (Fig. 2) to oscillate with a 180˚ range of freedom. For the body, we decided on an Arduino Car kit that includes a wooden-board chassis (Fig. 3) that could accommodate for the two wheels and the motors (Fig. 4), as well as for the batteries (Fig. 5) and the PYNQ-Z1 board (Fig. 6), which will have the motor driver and possibly the arduino shield along with it (Fig. 7). To top all of this off, we will be using jumper wires (Fig. 8) to connect the appropriate parts together. 
+
+#### Task Delegation
+Tomohiro Ohkubo (CSE) - Software and Documentation Specialist. 
+William Floyd (EE) - Sensor Implementation for HC-SR04 and Servo Motor
